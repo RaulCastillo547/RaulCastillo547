@@ -3,7 +3,7 @@
     <tr>
         <td style="text-align:center">
             <figure>
-                <img src='imgs\bonsai.gif' width="900px">
+                <img src='imgs\bonsai.gif' width="300px">
                 <figcaption style="text-align:center">My Bonsai Tree! <br> It will grow as I grow!</figcaption>
             </figure>
         </td>
