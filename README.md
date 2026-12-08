@@ -2,10 +2,8 @@
 <table>
     <tr>
         <td style="text-align:center">
-            <figure>
-                <img src='imgs\bonsai.gif' width="300px" style="display:block">
-                <figcaption style="text-align:center;display:block">My Bonsai Tree! <br> It will grow as I grow!</figcaption>
-            </figure>
+            <img src='imgs\bonsai.gif' width="300px" style="display:block">
+            <p style="text-align:center;display:block">My Bonsai Tree! <br> It will grow as I grow!</p>
         </td>
         <td>
             <p>I am pursuing a Master's in Computer Science at the University of South Florida. I enjoy making applications that do cool stuff with data and math.</p>
