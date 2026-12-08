@@ -1,5 +1,15 @@
-## Hi there 👋
+## Welcome to my GitHub Page! 👋
 
+I am pursuing a Master's in Computer Science at the University of South Florida. I enjoy making applications that do cool stuff with data and math.
+
+Currently, my professional interests lie in the intersection between
+- :wrench: Software Engineering
+- :bar_chart: Data Science
+- :robot: Machine Learning
+
+I am currently working on two applications:
+-  :sunny: ML Weather Platform: A FastAPI-based Weather app showcasing forecasts for the current day's high and low temperature based on machine learning models I trained myself.
+- :chart_with_upwards_trend: Differential Equation Visualizer: A frontend React application that implements
 <!--
 **RaulCastillo547/RaulCastillo547** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
