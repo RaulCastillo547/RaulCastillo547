@@ -4,7 +4,7 @@
         <td style="text-align:center">
             <figure>
                 <img src='imgs\bonsai.gif' width="300px" style="display:block">
-                <figcaption style="text-align:center">My Bonsai Tree! <br> It will grow as I grow!</figcaption>
+                <figcaption style="text-align:center;display:block">My Bonsai Tree! <br> It will grow as I grow!</figcaption>
             </figure>
         </td>
         <td>
