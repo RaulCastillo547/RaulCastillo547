@@ -1,7 +1,7 @@
 ## Welcome to my GitHub Page! 👋
 <table>
     <tr>
-        <td style="text-align:center">
+        <td style="align:center">
             <img src='imgs\bonsai.gif' width="300px" style="display:block">
             <p style="text-align:center;display:block;margin:auto">My Bonsai Tree! <br> It will grow as I grow!</p>
         </td>
