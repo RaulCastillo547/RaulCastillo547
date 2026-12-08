@@ -3,7 +3,6 @@
     <tr>
         <td style="align:center">
             <img src='imgs\bonsai.gif' width="300px" style="display:block">
-            <p style="text-align:center;display:block;margin:auto">My Bonsai Tree! <br> It will grow as I grow!</p>
         </td>
         <td>
             <p>I am pursuing a Master's in Computer Science at the University of South Florida. I enjoy making applications that do cool stuff with data and math.</p>
@@ -18,6 +17,7 @@
                 <li>☀️ ML Weather Platform: A FastAPI-based Weather app showcasing forecasts for the current day's high and low temperature based on machine learning models I trained myself.</li>
                 <li>📈 Differential Equation Visualizer: A frontend React application that implements</li>
             </ul>
+            <p><--- That is my Bonsai Tree; It will grow as I grow!</p>
         </td>
     </tr>
 </table>
