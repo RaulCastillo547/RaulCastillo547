@@ -1,7 +1,7 @@
 ## Welcome to my GitHub Page! 👋
 <table>
     <tr>
-        <td style="align:center">
+        <td style="align:center; padding: 0;">
             <img src='imgs\bonsai.gif' width="300px" style="display:block">
         </td>
         <td>
